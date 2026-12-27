@@ -1,5 +1,5 @@
 // ===== EDIT THESE =====
-const WHATSAPP = "2340000000000"; // your number, country code first, no + or spaces
+const WHATSAPP = "2348033296687"; // your number, country code first, no + or spaces
 const CURRENCY = "₦";
 // price: 0 shows "Price on request". Replace the descriptions with your real blurbs.
 const BOOKS = [
